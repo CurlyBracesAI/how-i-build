@@ -29,10 +29,10 @@ Companies that want an AI agent or app built to streamline their operations. I c
 - Secure patient portal: therapist-to-patient messaging through a private link with no patient login, messages encrypted at rest, a full audit trail, and no AI access to the conversation.
 - Designed for HIPAA-regulated data: runs on AWS under a signed BAA, with an encrypted, private-network database, AI inference through AWS Bedrock, and a single privacy gate in front of every AI call.
 
-**RosieRE: AI onboarding agent for Wellspring Suites** (founder and builder) — a platform grouping about 15 smaller apps, each automating one stage of the client onboarding journey.
+**RosieRE: AI onboarding agent for Wellspring Suites** (founder and builder) — a platform consisting of about 15 AI agents, each automating one stage of the client onboarding journey.
 
 - Built on top of Pipedrive, replacing a Make.com automation. Pipedrive is the first CRM supported, with others planned. It parses inquiries from web forms, email, voicemail, and SMS, screens about 100 partner listings with deterministic rules, then uses AI to rank the matches and draft a shortlist.
-- About 15 apps run the full pipeline: intake & shortlists, survey updates, shortlist-only regeneration, location-partner introductions, partner notifications, intro follow-ups, tours, tour follow-ups, triage reports, partner check-ins, morning follow-ups (update summaries → make decisions → write drafts), and three backlog-triage stages (introduced to owner, in conversation with owner, actively touring).
+- About 15 agents run the full pipeline: intake & shortlists, survey updates, shortlist-only regeneration, location-partner introductions, partner notifications, intro follow-ups, tours, tour follow-ups, triage reports, partner check-ins, morning follow-ups (update summaries → make decisions → write drafts), and three backlog-triage stages (introduced to owner, in conversation with owner, actively touring).
 - A three-step daily follow-up workflow: Rosie keeps a saved summary of each active client's full history, decides office by office whether to contact the client, the owner, both or nobody, then writes one consolidated email and text per person.
 - Human in the loop: only the first-touch welcome sends automatically. Everything after that is saved as an unsent draft that I review, edit, and send one at a time.
 - Safeguards built in: sender identity is never guessed, partners see only their own locations, recipients are re-verified before sending, and a failed step holds the draft instead of sending it.
